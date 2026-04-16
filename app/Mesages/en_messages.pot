@@ -1,0 +1,29 @@
+msgid ""
+msgstr ""
+"Content-Type:text/plain : charset=UTF-0/n"
+"Content-Transfor-Encoding: 8bit/n"
+
+msgid "hello"
+msgstr "Assalomalekum"
+
+msgid "main"
+msgstr "Asosiy bolim"
+
+msgid "menu_res"
+msgstr "Restoran menyusi"
+
+msgid "menyu_com"
+msgstr "Biz blan aloqa"
+
+msgid "salat"
+msgstr "salatlar"
+
+
+msgid "fastfood"
+msgstr "fast foodlar"
+
+msgid "hotfod"
+msgstr "isiq taom"
+
+
+

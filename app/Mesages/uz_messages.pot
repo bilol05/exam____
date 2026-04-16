@@ -1,0 +1,8 @@
+msgid ""
+msgstr ""
+"Content-Type:text/plain ; charset=UTF-0/n"
+"Content-Transfor-Encoding: 8bit/n"
+
+msgid "hello"
+msgstr "Assalomalekum"
+
